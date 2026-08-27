@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>🎂 Feliz Cumpleaños</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- GLOBOS -->
+    <div class="globos">
+        <span>🎈</span>
+        <span>🎈</span>
+        <span>🎈</span>
+        <span>🎈</span>
+        <span>🎈</span>
+    </div>
+
+    <!-- PANTALLA INICIAL -->
+    <section id="inicio" class="pantalla">
+
+        <div class="tarjeta">
+
+            <div class="regalo">🎁</div>
+
+            <h1>Tengo una sorpresa para ti</h1>
+
+            <p>
+                Hay algo especial que quiero mostrarte...
+            </p>
+
+            <button onclick="abrirSorpresa()">
+                ABRIR SORPRESA ✨
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main id="contenido" class="oculto">
+
+        <!-- HERO -->
+        <section class="hero">
+
+            <p class="pequeno">HOY ES UN DÍA ESPECIAL</p>
+
+            <h1>
+                🎉 ¡Feliz Cumpleaños! 🎉
+            </h1>
+
+            <h2>
+                Mi persona especial 💖
+            </h2>
+
+            <p class="mensaje-corto">
+                Que este nuevo año de vida esté lleno
+                de momentos increíbles, alegría y muchas
+                razones para sonreír.
+            </p>
+
+            <div class="pastel">
+                🎂
+            </div>
+
+        </section>
+
+
+        <!-- CUENTA REGRESIVA -->
+        <section class="contador">
+
+            <h2>⏰ Cuenta regresiva</h2>
+
+            <div class="tiempo">
+
+                <div>
+                    <span id="dias">00</span>
+                    <small>Días</small>
+                </div>
+
+                <div>
+                    <span id="horas">00</span>
+                    <small>Horas</small>
+                </div>
+
+                <div>
+                    <span id="minutos">00</span>
+                    <small>Minutos</small>
+                </div>
+
+                <div>
+                    <span id="segundos">00</span>
+                    <small>Segundos</small>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- MENSAJE -->
+        <section class="mensaje">
+
+            <h2>💌 Un pequeño mensaje</h2>
+
+            <p>
+                Primero que nada feliz cumpleaños hermosa mujer mi amor MÍ amorcito mío hoy es un día especial tus 21 añitos no tan lejos ahora de mi edad jijiji, un dia como hoy naciste y quien iba a pensar que ibas a hacerme muy feliz. Se que para tí lo tomas como un día normal pero así siendo normal puede ser especial, que más quisiera poder estar a tu lado ahora mismo pero ya para mas adelante se que se podrá, se que hubiera sido lindo que tú mamá estuviera acá y que más me gustaría que tú mami esté acá contigo pero sabes que tú mami te adora y no pudo venir por eso de los pasajes, ahora solo trata de disfrutarlo a tu manera y en lo que se pueda, yo estaré contigo en el mayor de los momentos, no te haré renegar en ningún momento, te haré caso en todo porque hoy es tu día y creeme que todo lo mío para tí es de todo corazón y con todo el amor que te tengo, quiero que sepas que estoy emocionado porque realmente quiero hacerte sentir especial en casa momento cada instante, no quiero que nada salga mal, quiero que sea lo más bonito. Se que no estamos del todo bien amor peor fuera de todo eso se que podremos salir de todo y vivir más cumpleañeros juntos, tanto como el tuyo o el mío. TE AMO MUCHO MI AMORCITO MÍO ❤️ TE AMO UN MONTÓN
+            </p>
+
+            <p>
+                Espero que todos tus deseos se hagan
+                realidad y que nunca te falten motivos
+                para sonreír. ✨
+            </p>
+
+            <p class="firma">
+                Con mucho cariño ❤️
+            </p>
+
+        </section>
+
+
+        <!-- FOTOS -->
+        <section class="galeria">
+
+            <h2>Algunos recuerdos</h2>
+
+            <div class="fotos">
+
+                <div class="foto">
+                    <img src="img/WhatsApp Image 2026-08-26 at 23.51.09 (1).jpeg" alt="Recuerdo 1">
+                    <p>Un recuerdo para guardar ❤️</p>
+                </div>
+
+                <div class="foto">
+                    <img src="img/WhatsApp Image 2026-08-26 at 23.51.09.jpeg" alt="Recuerdo 2">
+                    <p>Un momento especial ✨</p>
+                </div>
+
+                <div class="foto">
+                    <img src="img/WhatsApp Image 2026-08-26 at 23.51.42.jpeg" alt="Recuerdo 3">
+                    <p>Hermosa como siempre 💖</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- SORPRESA FINAL -->
+        <section class="sorpresa">
+
+            <h2> ¿Quieres ver la sorpresa?</h2>
+
+            <button onclick="mostrarMensaje()">
+                PRESIONA AQUÍ 💖
+            </button>
+
+            <div id="mensajeFinal" class="mensaje-final oculto">
+
+                <h2>🎉 ¡SORPRESA! 🎉</h2>
+
+                <p>
+                    Hare que este dia sea muy especial mi amor TE AMOOOOO
+                    te lo dire una y mil veces mas, sin fin de veces
+                </p>
+
+                <div class="corazones">
+                    ❤️ 💖 ❤️ 💕 ❤️
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <footer>
+
+            <p>
+                Hecho con ❤️ para alguien especial
+            </p>
+
+        </footer>
+
+    </main>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
